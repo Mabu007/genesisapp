@@ -172,7 +172,7 @@ module.exports = async function handler(req, res) {
       headers: {
         "Authorization": "Bearer " + openRouterKey,
         "Content-Type": "application/json",
-        "HTTP-Referer": "https://genesis-best-service.vercel.app/",
+        "HTTP-Referer": origin || (req.headers.host ? "https://" + req.headers.host : "https://localhost"),
         "X-Title": "Genesis Best Service"
       },
       body: JSON.stringify({
