@@ -46,7 +46,6 @@
     const name = window.location.hash.replace("#", "");
     if (tabs.includes(name)) navigate(name);
   });
-  document.getElementById("current-year").textContent = String(new Date().getFullYear());
   const initialTab = window.location.hash.replace("#", "");
   navigate(tabs.includes(initialTab) ? initialTab : "home");
 
