@@ -42,3 +42,10 @@
 .home-extra-emergency{border-color:#102947;color:#fff;background:linear-gradient(125deg,#123b65,#07152b)}.home-extra-emergency .home-extra-copy small{color:#8ce0ff}.home-extra-emergency .home-extra-copy strong{color:#fff}.home-extra-emergency .home-extra-copy em{color:#8ce0ff}.home-extra-symbol{width:88px;height:88px;flex:0 0 88px;display:grid;place-items:center;border:1px solid rgba(0,191,255,.3);border-radius:24px;color:#8ce0ff;background:rgba(0,191,255,.1);font-family:"Michroma",sans-serif;font-size:18px}
 @media(max-width:1120px){.home-action-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-action-card:first-child{grid-column:span 2;min-height:310px}.home-action-card{min-height:270px}}
 @media(max-width:620px){.home-task-heading{margin-bottom:17px}.home-task-heading p{font-size:10px}.home-action-grid{grid-template-columns:1fr;gap:11px}.home-action-card,.home-action-card:first-child{grid-column:auto;min-height:220px;padding:16px;border-radius:19px}.home-action-photo{min-height:245px!important}.home-card-copy strong{font-size:21px}.home-card-copy small{font-size:10px}.home-extra-grid{grid-template-columns:1fr;gap:10px;margin-top:11px}.home-extra-card{min-height:122px;padding:12px;gap:13px}.home-extra-image{height:96px}.home-extra-copy strong{font-size:13px}.home-extra-symbol{width:66px;height:66px;flex-basis:66px;border-radius:19px;font-size:14px}}
+
+/* Updated official Genesis wordmark */
+.brand{min-width:0;gap:0}.brand-mark{width:clamp(150px,16vw,205px);height:49px;border-radius:0;background:transparent;overflow:visible;display:flex;justify-content:flex-start}
+.brand-mark img{width:100%;height:100%;object-fit:contain;object-position:left center}.brand-copy{display:none}
+.install-dialog-mark{width:190px;height:58px;margin-bottom:19px;border-radius:0;background:transparent;display:flex;justify-content:flex-start}
+.install-dialog-mark img{width:100%;height:100%;object-fit:contain;object-position:left center}
+@media(max-width:620px){.brand-mark{width:146px;height:40px}.install-dialog-mark{width:170px;height:52px}}
